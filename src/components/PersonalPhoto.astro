@@ -1,0 +1,17 @@
+---
+const { variant = 'home' } = Astro.props;
+const isAbout = variant === 'about';
+---
+<figure class:list={['personal-photo', { 'landscape': isAbout }]}>
+  <div class="photo-frame">
+    <img src="/images/keming-portrait.webp" alt="Keming Zhou standing beside a lake under a blue sky" width="2048" height="1152" loading={isAbout ? 'eager' : 'lazy'} decoding="async" />
+  </div>
+  <figcaption><span>FIG. 01 / LIFE</span><span>A moment outdoors.</span></figcaption>
+</figure>
+<style>
+  .personal-photo { margin: 0; min-width: 0; width: 100%; }
+  .photo-frame { padding: 7px; border: 1px solid var(--line); background: #fff; }
+  img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 65%; }
+  .landscape img { aspect-ratio: 16 / 9; object-fit: contain; }
+  figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-top: 9px; color: var(--muted); font-size: 10px; letter-spacing: .07em; }
+</style>
