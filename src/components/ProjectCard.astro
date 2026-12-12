@@ -1,0 +1,4 @@
+---
+const {project:p}=Astro.props;
+---
+<a class={`project-card ${p.color}`} href={`/work/${p.slug}/`}><span class="eyebrow">{p.type}</span><h3>{p.name}</h3><p>{p.intro}</p><span class="card-link">Explore project <span aria-hidden="true">↗</span></span></a>
