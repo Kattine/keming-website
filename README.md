@@ -1,4 +1,4 @@
-# Keming Zhou — Life, Intelligence & Possibility
+# My Website — Life, Intelligence & Possibility
 
 **[Visit the live website →](https://keming-website.vercel.app/)**
 
