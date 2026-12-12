@@ -43,14 +43,6 @@ Development follows a feature-branch and pull-request workflow with automated de
 
 Merging approved changes into `main` triggers production deployment.
 
-## Privacy & Maintenance
-
-The website does not host private resumes, confidential research archives, or proprietary project materials.
-
-Dependency security findings are reviewed regularly. Repository visibility remains restricted pending a review of historical content.
-
-Original photography by Keming Zhou.
-
 ---
 
 *Life. Intelligence. Possibility.*
